@@ -1,4 +1,4 @@
-const api = 'https://advent.sqwiglyy.workers.dev';
+const api = 'https://granny-advent.sqwiglyy.workers.dev';
 
 const doors = document.querySelector('#doors');
 const status = document.querySelector('#status');
