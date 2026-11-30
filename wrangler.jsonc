@@ -1,0 +1,18 @@
+{
+  "name": "granny-advent",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/calendar", "/video/*", "/feedback", "/opened"]
+  },
+  "r2_buckets": [{
+    "binding": "ADVENT_VIDEOS",
+    "bucket_name": "granny-advent-videos"
+  }],
+  "vars": {
+    "SITE_ORIGIN": "https://granny-advent.sqwiglyy.workers.dev",
+    "PREVIEW_MODE": "false"
+  }
+}
