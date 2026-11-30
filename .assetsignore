@@ -1,0 +1,6 @@
+worker.mjs
+wrangler.jsonc
+README.md
+CNAME
+.github/
+.git/
