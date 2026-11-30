@@ -117,7 +117,7 @@ export default {
     }
 
     if (request.method === 'POST' && path === '/feedback') {
-      if (!env.FEEDBACK_CODE || !env.DISCORD_WEBHOOK_URL) {
+      if (!env.DISCORD_WEBHOOK_URL) {
         return reply({ error: 'Feedback is waiting to be connected.' }, 503);
       }
       let body;
@@ -126,7 +126,6 @@ export default {
       } catch {
         return reply({ error: 'Invalid message.' }, 400);
       }
-      if (body?.code !== env.FEEDBACK_CODE) return reply({ error: 'Check your feedback code.' }, 403);
       const content = typeof body.message === 'string' ? body.message.trim() : '';
       if (!content || content.length > 1000) return reply({ error: 'Enter 1–1,000 characters.' }, 400);
       try {
